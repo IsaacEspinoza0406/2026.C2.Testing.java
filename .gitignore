@@ -1,0 +1,43 @@
+# ==========================================
+# Java & Maven (Selenium)
+# ==========================================
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+
+# Configuraciones de IDEs (IntelliJ, Eclipse, VS Code)
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# ==========================================
+# Node.js & Cypress
+# ==========================================
+# Dependencias pesadas
+node_modules/
+
+# Archivos de reportes y medios de Cypress (opcional, pero recomendado)
+cypress/videos/
+cypress/screenshots/
+*.mp4
+
+# ==========================================
+# Variables de Entorno y Seguridad
+# ==========================================
+# NUNCA subir datos reales ni credenciales. Si necesitas mostrar la estructura, 
+# sube solo un archivo de ejemplo (ej. .env.example) con datos falsos.
+.env
+.env.local
+.env.*.local
+
+# ==========================================
+# Sistema Operativo
+# ==========================================
+.DS_Store
+Thumbs.db
